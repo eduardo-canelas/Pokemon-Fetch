@@ -9,18 +9,23 @@
 </head>
 
 <body>
-    <div>
-        <h1>Name or ID</h1>
-        <input type="text" id="pokemonName" placeholder="Enter Pokemon Name or ID">
-        <img id="pokemonImage" src="" alt="pokemon-image">
-        <audio id="pokemonAudio" src=""></audio>
-        <select name="pokemonMoves" id="pokemonMoves">
-            <option value=""></option>
-        </select>
-        <button id="fetchPokemon">Add to Team</button>
-        <div id="team">
-            
+    <div id="pokemonContainer">
+        <h1 id="yellow">Pokemon Fetch</h1>
+        <h1 id="red">Name or ID</h1>
+        <div id="inputContainer">
+            <input type="text" id="pokemonName" placeholder="Enter Pokemon Name or ID">
+            <button id="fetchPokemon">Fetch Pokemon</button>
         </div>
+        <img id="pokemonImage" src="./assets/pokeball.png" alt="pokemon-image">
+        <audio id="pokemonAudio" src="" controls></audio>
+        <div id="movesContainer">
+            <select name="pokemonMoves" id="move1"></select>
+            <select name="pokemonMoves" id="move2"></select>
+            <select name="pokemonMoves" id="move3"></select>
+            <select name="pokemonMoves" id="move4"></select>
+        </div>
+        <button id="addToTeam">Add to Team</button>
+        <div id="teamRoster"></div>
     </div>
     <script src="./js/index.js"></script>
 </body>
