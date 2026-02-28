@@ -12,6 +12,9 @@ const teamRoster = document.getElementById("teamRoster");
 
 async function fetchPokemon(pokemonName) {
     try {
+        const notFoundMessage = document.getElementById("notFoundMessage");
+        notFoundMessage.style.display = "none";
+
 
         if (pokemonCache[pokemonName]) {
             console.log("Found it Using cached data");
@@ -85,6 +88,9 @@ async function fetchPokemon(pokemonName) {
 
     } catch (error) {
         console.log(error);
+        const notFoundMessage = document.getElementById("notFoundMessage");
+        notFoundMessage.style.display = "flex";
+        notFoundMessage.innerText = "No Pokemon Found with that name or ID";
     }
 }
 
